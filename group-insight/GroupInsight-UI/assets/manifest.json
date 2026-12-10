@@ -1,0 +1,518 @@
+[
+  {
+    "path": "assets/brand/app-icon-512.png",
+    "format": "png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/brand/app.ico",
+    "format": "ico"
+  },
+  {
+    "path": "assets/brand/logo.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/brand/logo.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/decor/card-wave-blue.png",
+    "format": "png",
+    "size": [
+      720,
+      180
+    ]
+  },
+  {
+    "path": "assets/decor/card-wave-blue.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/decor/card-wave-green.png",
+    "format": "png",
+    "size": [
+      720,
+      180
+    ]
+  },
+  {
+    "path": "assets/decor/card-wave-green.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/decor/card-wave-orange.png",
+    "format": "png",
+    "size": [
+      720,
+      180
+    ]
+  },
+  {
+    "path": "assets/decor/card-wave-orange.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/decor/card-wave-purple.png",
+    "format": "png",
+    "size": [
+      720,
+      180
+    ]
+  },
+  {
+    "path": "assets/decor/card-wave-purple.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/decor/sidebar-wave.png",
+    "format": "png",
+    "size": [
+      560,
+      900
+    ]
+  },
+  {
+    "path": "assets/decor/sidebar-wave.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/calendar.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/calendar.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/check.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/check.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/chevron.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/chevron.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/clock.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/clock.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/close.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/close.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/compare.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/compare.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/database.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/database.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/download.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/download.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/file.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/file.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/filter.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/filter.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/folder.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/folder.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/groups.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/groups.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/help.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/help.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/image.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/image.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/link.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/link.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/members.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/members.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/message.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/message.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/network.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/network.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/overview.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/overview.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/plus.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/plus.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/refresh.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/refresh.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/reports.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/reports.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/search.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/search.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/settings.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/settings.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/shield.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/shield.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/subscriptions.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/subscriptions.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/warning.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/warning.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/icons/words.png",
+    "format": "png",
+    "size": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "assets/icons/words.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-1.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-1.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-2.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-2.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-3.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-3.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-4.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-4.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-5.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-5.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-6.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-6.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-7.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-7.svg",
+    "format": "svg"
+  },
+  {
+    "path": "assets/placeholders/avatar-8.png",
+    "format": "png",
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/placeholders/avatar-8.svg",
+    "format": "svg"
+  }
+]

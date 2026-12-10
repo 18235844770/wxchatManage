@@ -1,0 +1,11 @@
+{
+  "name": "group-insight",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local group message statistics desktop app",
+  "scripts": {
+    "dev:desktop": "pnpm --dir apps/desktop dev",
+    "build:desktop": "pnpm --dir apps/desktop build",
+    "test:desktop": "pnpm --dir apps/desktop test"
+  }
+}

@@ -1,0 +1,42 @@
+:root {
+  color: #1a2332;
+  background: #f3f0e8;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --gi-ink: #15202b;
+  --gi-teal: #0e7c66;
+  --gi-amber: #c47b2b;
+  --gi-line: #e4ddd0;
+  --gi-card: #fffdf8;
+  --el-color-primary: #0e7c66;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+
+.shell { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+.side { background: var(--gi-ink); color: #f4efe6; padding: 22px 16px; display: flex; flex-direction: column; gap: 18px; }
+.brand { font-weight: 700; letter-spacing: 0.04em; }
+.brand small { display: block; font-weight: 400; color: #b7c0c8; margin-top: 4px; }
+.side nav { display: flex; flex-direction: column; gap: 4px; }
+.side a { padding: 8px 10px; border-radius: 8px; color: #d5dde4; }
+.side a.router-link-active { background: #234056; color: white; }
+.main { display: flex; flex-direction: column; min-width: 0; }
+.top { display: flex; gap: 12px; align-items: center; padding: 14px 20px; border-bottom: 1px solid var(--gi-line); background: #faf7f1; }
+.content { padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.foot { margin-top: auto; padding: 10px 20px; color: #66717c; font-size: 12px; border-top: 1px solid var(--gi-line); }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.card, .panel { background: var(--gi-card); border: 1px solid var(--gi-line); border-radius: 14px; padding: 16px; }
+.card .label { color: #6d6256; font-size: 13px; }
+.card strong { display: block; margin-top: 6px; font-size: 28px; }
+.panel h2 { margin: 0 0 12px; font-size: 16px; }
+.chart { height: 320px; }
+.state { padding: 28px; text-align: center; color: #6d6256; }
+.hit { background: #f3d7a1; border-radius: 3px; }
+.banner { background: #f8e8c8; border: 1px solid #e2c48a; padding: 10px 12px; border-radius: 10px; }
+@media (max-width: 960px) {
+  .shell { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .side nav { flex-direction: row; flex-wrap: wrap; }
+}

@@ -1,0 +1,20 @@
+from alembic import context
+from sqlalchemy import create_engine, pool
+
+from app.core.config import database_path
+from app.core.db import create_schema
+from app.models.tables import Base
+
+config = context.config
+target_metadata = Base.metadata
+
+
+def run_migrations_online() -> None:
+    connectable = create_engine("sqlite:///" + database_path().resolve().as_posix(), poolclass=pool.NullPool)
+    with connectable.connect() as connection:
+        context.configure(connection=connection, target_metadata=target_metadata, render_as_batch=True)
+        with context.begin_transaction():
+            context.run_migrations()
+
+
+run_migrations_online()

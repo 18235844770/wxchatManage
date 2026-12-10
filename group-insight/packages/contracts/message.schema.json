@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://group-insight.local/contracts/import-record.schema.json",
+  "title": "GroupInsight import record",
+  "oneOf": [
+    { "$ref": "#/$defs/message" },
+    { "$ref": "#/$defs/snapshot" }
+  ],
+  "$defs": {
+    "message": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["record_type", "group_id", "external_id", "sent_at_ms", "type"],
+      "properties": {
+        "record_type": { "const": "message" },
+        "group_id": { "type": "string", "minLength": 1 },
+        "group_name": { "type": "string" },
+        "external_id": { "type": "string", "minLength": 1 },
+        "sent_at_ms": { "type": "integer", "minimum": 0 },
+        "type": {
+          "enum": ["text", "image", "voice", "video", "sticker", "file", "link", "system", "unknown"]
+        },
+        "text": { "type": "string" },
+        "sender_id": { "type": "string" },
+        "sender_name": { "type": "string" },
+        "reply_to_external_id": { "type": ["string", "null"] },
+        "mentions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["record_type", "group_id", "captured_at_ms", "member_count", "completeness", "members"],
+      "properties": {
+        "record_type": { "const": "snapshot" },
+        "group_id": { "type": "string" },
+        "group_name": { "type": "string" },
+        "captured_at_ms": { "type": "integer" },
+        "member_count": { "type": "integer", "minimum": 0 },
+        "completeness": {
+          "enum": ["complete", "reliable", "current_roster", "partial", "unknown"]
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["external_id"],
+            "properties": {
+              "external_id": { "type": "string" },
+              "display_name": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

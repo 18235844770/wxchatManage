@@ -1,0 +1,3 @@
+# Third-party installer and local diagnostic dumps. Not required to run the app.
+*.exe
+WeFlow-Lite-*.json

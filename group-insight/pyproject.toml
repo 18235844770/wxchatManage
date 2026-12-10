@@ -1,0 +1,10 @@
+[project]
+name = "group-insight"
+version = "0.1.0"
+description = "Local WeChat group message statistics. No AI, no outbound messaging."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["services/backend/tests"]
+pythonpath = ["services/backend"]
+addopts = "-q"
